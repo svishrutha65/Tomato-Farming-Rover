@@ -77,26 +77,26 @@ http://192.168.4.1:81/stream
 
 ### 🚜 Rover System Demo
 
-[▶ Watch Rover System Demo](https://youtu.be/SywYewA_Va4?si=rCqZMHQAIErBjxgq)
+▶ Watch Rover System Demo](https://youtu.be/SywYewA_Va4?si=rCqZMHQAIErBjxgq
 
 ---
 
 ### 🍅 Tomato Detection Demo
 
-[▶ Watch Tomato Detection Demo](https://youtube.com/shorts/9Cp_U19A2y8?feature=share)
+▶ Watch Tomato Detection Demo](https://youtube.com/shorts/9Cp_U19A2y8?feature=share
 
 ### 🍅 Tomato Disease Detection 
 
-[▶ Watch Tomato Disease Detection Demo](https://youtu.be/YaMoYmBTEOo))
+▶ Watch Tomato Disease Detection Demo](https://youtu.be/YaMoYmBTEOo
 
-[▶ Watch Tomato Disease Detection Demo](https://youtu.be/1pLHz0OlPNg))
+▶ Watch Tomato Disease Detection Demo](https://youtu.be/1pLHz0OlPNg
 
 ## ⚡ How to Run
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Logesh-AJ/Tomato-Farming-Rover.git
+git clone https://github.com/svishrutha65/Tomato-Farming-Rover.git
 ```
 
 ### 2. Navigate to project directory
@@ -198,6 +198,6 @@ This work is published in IEEE conference (ICEARS 2026).
 
 ## 👤 Author
 
-**Logesh A J**
+**Vishrutha S**
 
 ---
